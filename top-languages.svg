@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200" role="img" aria-label="Top languages by repository">
+<style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif}</style>
+<rect x="0.5" y="0.5" width="359" height="199" rx="6" fill="#1a1b27" stroke="#2f3b54" />
+<text x="25" y="35" fill="#70a5fd" font-size="18" font-weight="600">Top Languages by Repo</text>
+<rect x="25" y="53" width="11" height="11" rx="2" fill="#3572A5" />
+<text x="45" y="62" fill="#a9fef7" font-size="13">Python <tspan opacity="0.65">36.0%</tspan></text>
+<rect x="25" y="77" width="11" height="11" rx="2" fill="#DA5B0B" />
+<text x="45" y="86" fill="#a9fef7" font-size="13">Jupyter Notebook <tspan opacity="0.65">25.1%</tspan></text>
+<rect x="25" y="101" width="11" height="11" rx="2" fill="#e34c26" />
+<text x="45" y="110" fill="#a9fef7" font-size="13">HTML <tspan opacity="0.65">15.0%</tspan></text>
+<rect x="25" y="125" width="11" height="11" rx="2" fill="#89e051" />
+<text x="45" y="134" fill="#a9fef7" font-size="13">Shell <tspan opacity="0.65">13.0%</tspan></text>
+<rect x="25" y="149" width="11" height="11" rx="2" fill="#f7768e" />
+<text x="45" y="158" fill="#a9fef7" font-size="13">Go <tspan opacity="0.65">10.9%</tspan></text>
+<path d="M 280.00 58.00 A 52 52 0 0 1 320.06 143.16 L 303.11 129.13 A 30 30 0 0 0 280.00 80.00 Z" fill="#3572A5" />
+<path d="M 320.06 143.16 A 52 52 0 0 1 246.65 149.89 L 260.76 133.02 A 30 30 0 0 0 303.11 129.13 Z" fill="#DA5B0B" />
+<path d="M 246.65 149.89 A 52 52 0 0 1 228.13 106.38 L 250.07 107.91 A 30 30 0 0 0 260.76 133.02 Z" fill="#e34c26" />
+<path d="M 228.13 106.38 A 52 52 0 0 1 247.15 69.69 L 261.05 86.75 A 30 30 0 0 0 250.07 107.91 Z" fill="#89e051" />
+<path d="M 247.15 69.69 A 52 52 0 0 1 280.00 58.00 L 280.00 80.00 A 30 30 0 0 0 261.05 86.75 Z" fill="#f7768e" />
+</svg>
